@@ -27,6 +27,10 @@ a{color:var(--blue)}
 .btn{display:inline-block;margin-top:8px;padding:10px 20px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;letter-spacing:1px;
   clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
 .checksum{overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+code{display:block;word-break:break-all;font-size:12px;color:var(--muted);margin-top:4px}
+.hash{margin-top:14px;font-size:13px;color:var(--muted)}
+ol{padding-left:20px;margin:0 0 10px}
+li{margin:6px 0}
 footer{margin-top:48px;border-top:1px solid var(--border);padding-top:16px;color:var(--muted);font-size:14px;text-align:center}
 footer a{margin:0 8px}
 </style>
@@ -41,9 +45,21 @@ footer a{margin:0 8px}
 </section>
 
 <div class="card status">
-<b>Statut : bêta Android disponible — version 0.1.</b><br>
-<a class="btn" href="https://github.com/CipherSentineldmg/AXIS_beta/releases/download/v0.1.0-beta/Axis-beta-0.1.apk">Télécharger l'APK</a>
-<p><b>Empreinte SHA-256 :</b><br><code class="checksum">37566bdc85bcbfa3e2910bece633242116b9f3a790b8336e87ede37c6c2c83d1</code></p>
+<b>Bêta 0.1 — Android (APK)</b><br>
+Gratuite. Version de test : des bogues sont possibles, et tes retours sont bienvenus. La bêta dure 30 jours, du 11 décembre 2026 au 10 janvier 2027.<br>
+<a class="btn" href="https://github.com/CipherSentineldmg/AXIS_beta/releases/download/v0.1.0-beta/Axis-beta-0.1.apk">Télécharger l'APK (4,2 Mo)</a>
+<div class="hash"><b>Empreinte SHA-256</b> (pour vérifier ton téléchargement) :<br><code>37566bdc85bcbfa3e2910bece633242116b9f3a790b8336e87ede37c6c2c83d1</code></div>
+</div>
+
+<h2>Installer la bêta</h2>
+<div class="card">
+<ol>
+<li>Télécharge l'APK depuis ton téléphone Android.</li>
+<li>Ouvre le fichier. Android te demandera d'autoriser l'installation depuis ton navigateur : accepte.</li>
+<li>Android ou Google Play Protect peut afficher un avertissement « application non reconnue ». C'est normal : AXIS n'est pas encore sur le Play Store.</li>
+<li>Au premier lancement, accepte les notifications pour recevoir le rappel quotidien.</li>
+</ol>
+Un bogue, une idée ? <a href="https://github.com/CipherSentineldmg/AXIS_beta/issues">Ouvre un ticket</a> ou écris à <a href="mailto:charles.soc@proton.me">charles.soc@proton.me</a>.
 </div>
 
 <h2>Comment ça marche</h2>
